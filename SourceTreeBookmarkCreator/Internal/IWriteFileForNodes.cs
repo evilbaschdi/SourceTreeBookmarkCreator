@@ -3,6 +3,4 @@
 namespace SourceTreeBookmarkCreator.Internal;
 
 /// <inheritdoc />
-public interface IWriteFileForNodes : IRun
-{
-}
+public interface IWriteFileForNodes : IRun;

@@ -21,7 +21,7 @@ public class WalkTheDirectoryTree : IWalkTheDirectoryTree
         var folderNodeName = string.IsNullOrWhiteSpace(parentDirectory) ? directoryName : $"{parentDirectory}\\{directoryName}";
 
         var tldGitFolders = Directory.GetDirectories(currentDirectory, ".git", SearchOption.TopDirectoryOnly);
-        if (tldGitFolders.Any())
+        if (tldGitFolders.Length != 0)
         {
             var bookmarkNode = new BookmarkNode
                                {

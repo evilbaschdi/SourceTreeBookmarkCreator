@@ -3,6 +3,4 @@
 namespace SourceTreeBookmarkCreator.Internal;
 
 /// <inheritdoc />
-public interface IOutputPath : IString
-{
-}
+public interface IOutputPath : IString;

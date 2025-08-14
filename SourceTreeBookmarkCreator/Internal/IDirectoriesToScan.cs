@@ -3,6 +3,4 @@
 namespace SourceTreeBookmarkCreator.Internal;
 
 /// <inheritdoc />
-public interface IDirectoriesToScan : IValueOfList<string>
-{
-}
+public interface IDirectoriesToScan : IListOf<string>;

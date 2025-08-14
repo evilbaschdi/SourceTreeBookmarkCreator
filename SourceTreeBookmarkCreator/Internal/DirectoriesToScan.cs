@@ -29,7 +29,7 @@ public class DirectoriesToScan : CachedValue<List<string>>, IDirectoriesToScan
         {
             var pathsFromArgs = _args.ToList();
 
-            if (pathsFromArgs.Any())
+            if (pathsFromArgs.Count != 0)
             {
                 return pathsFromArgs;
             }

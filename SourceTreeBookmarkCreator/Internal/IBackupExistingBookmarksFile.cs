@@ -3,6 +3,4 @@
 namespace SourceTreeBookmarkCreator.Internal;
 
 /// <inheritdoc />
-public interface IBackupExistingBookmarksFile : IRun
-{
-}
+public interface IBackupExistingBookmarksFile : IRun;

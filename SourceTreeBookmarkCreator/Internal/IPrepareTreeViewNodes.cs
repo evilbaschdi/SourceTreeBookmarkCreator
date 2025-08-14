@@ -4,6 +4,4 @@ using SourceTreeBookmarkCreator.Models;
 namespace SourceTreeBookmarkCreator.Internal;
 
 /// <inheritdoc />
-public interface IPrepareTreeViewNodes : IValueOfList<TreeViewNode>
-{
-}
+public interface IPrepareTreeViewNodes : IListOf<TreeViewNode>;

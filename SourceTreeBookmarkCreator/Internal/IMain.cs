@@ -3,6 +3,4 @@
 namespace SourceTreeBookmarkCreator.Internal;
 
 /// <inheritdoc />
-public interface IMain : IRun
-{
-}
+public interface IMain : IRun;
