@@ -30,7 +30,7 @@ public class PrepareTreeViewNodes : IPrepareTreeViewNodes
         {
             var directoriesToScan = _directoriesToScan.Value;
 
-            if (!directoriesToScan.Any())
+            if (directoriesToScan.Count == 0)
             {
                 WriteLine("No paths found to process!");
             }
