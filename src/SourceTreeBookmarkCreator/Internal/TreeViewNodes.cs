@@ -1,4 +1,4 @@
-﻿using EvilBaschdi.Core;
+using EvilBaschdi.Core;
 using SourceTreeBookmarkCreator.Models;
 
 namespace SourceTreeBookmarkCreator.Internal;

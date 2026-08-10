@@ -45,7 +45,7 @@
 		</PackageReference>
 	</ItemGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\SourceTreeBookmarkCreator\SourceTreeBookmarkCreator.csproj" />
+		<ProjectReference Include="..\..\src\SourceTreeBookmarkCreator\SourceTreeBookmarkCreator.csproj" />
 	</ItemGroup>
 
 </Project>

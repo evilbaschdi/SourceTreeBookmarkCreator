@@ -1,4 +1,4 @@
-﻿namespace SourceTreeBookmarkCreator.Tests;
+namespace SourceTreeBookmarkCreator.Tests;
 
 /// <summary>
 ///     Do not delete this class.

@@ -1,9 +1,13 @@
-<Solution>
+﻿<Solution>
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
     <File Path="global.json" />
     <File Path="NuGet.config" />
   </Folder>
-  <Project Path="SourceTreeBookmarkCreator.Tests/SourceTreeBookmarkCreator.Tests.csproj" />
-  <Project Path="SourceTreeBookmarkCreator/SourceTreeBookmarkCreator.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/SourceTreeBookmarkCreator/SourceTreeBookmarkCreator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SourceTreeBookmarkCreator.Tests/SourceTreeBookmarkCreator.Tests.csproj" />
+  </Folder>
 </Solution>

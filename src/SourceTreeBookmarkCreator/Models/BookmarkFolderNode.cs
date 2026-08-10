@@ -1,4 +1,4 @@
-﻿namespace SourceTreeBookmarkCreator.Models;
+namespace SourceTreeBookmarkCreator.Models;
 
 /// <inheritdoc />
 public class BookmarkFolderNode : TreeViewNode

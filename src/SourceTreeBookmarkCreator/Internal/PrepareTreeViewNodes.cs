@@ -1,4 +1,4 @@
-﻿using SourceTreeBookmarkCreator.Models;
+using SourceTreeBookmarkCreator.Models;
 using static System.Console;
 
 namespace SourceTreeBookmarkCreator.Internal;
