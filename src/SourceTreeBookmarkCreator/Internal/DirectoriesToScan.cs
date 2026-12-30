@@ -1,5 +1,5 @@
-using EvilBaschdi.Core;
-using EvilBaschdi.Core.Internal;
+using SWalter.Core;
+using SWalter.Core.Internal;
 using JetBrains.Annotations;
 
 namespace SourceTreeBookmarkCreator.Internal;

@@ -1,4 +1,4 @@
-using EvilBaschdi.Core.Internal;
+using SWalter.Core.Internal;
 using SourceTreeBookmarkCreator.Internal;
 using static System.Console;
 
